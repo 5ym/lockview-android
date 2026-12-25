@@ -39,7 +39,7 @@ jobs:
       - name: Collect APK
         run: cp app/build/outputs/apk/release/*.apk "lockview-${GITHUB_REF_NAME}.apk"
 
-      - uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
+      - uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           files: lockview-*.apk
           # 前回のタグからのコミットとPRからリリース本文を自動生成する。
